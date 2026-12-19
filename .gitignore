@@ -1,0 +1,52 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+build/
+.pub/
+.pub-cache/
+.pubignore
+.flutter-plugins
+.flutter-plugins-dependencies
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.widget_preview/
+
+# Android / Gradle
+**/.gradle/
+**/.kotlin/
+**/android/local.properties
+*.log
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+/android/key.properties
+*.apk
+*.aab
+*.ap_
+*.jks
+*.keystore
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets & local exports
+lib/config/api_keys.dart
+garantiyka_export.json
+
+# Generated
+*.g.dart
+*.freezed.dart
+
+# Test coverage
+coverage/
+
+# Local
+.env
+*.env.local
